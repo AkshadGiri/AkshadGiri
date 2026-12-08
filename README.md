@@ -1,123 +1,94 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Akshad%20Giri&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Full-Stack%20Developer%20|%20MERN%20Stack&descAlignY=51" />
+  <img src="./assets/header.svg" alt="Akshad Giri, Full-Stack Developer" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F7F7&center=true&vCenter=true&width=600&lines=Full-Stack+Developer+(MERN);Building+Scalable+Web+Apps;Exploring+Cloud+%26+DevOps;Always+Shipping+Something+New" />
+  <a href="RESUME_LINK_HERE"><img src="./assets/resume.svg" alt="View Resume" height="56" /></a>
+  &nbsp;
+  <a href="PORTFOLIO_LINK_HERE"><img src="./assets/portfolio.svg" alt="Visit Portfolio" height="56" /></a>
+  &nbsp;
+  <a href="mailto:akshad19oct@gmail.com"><img src="./assets/email.svg" alt="Email me" height="56" /></a>
 </p>
 
-### 👨‍💻 About Me
+<br />
 
-I'm a passionate **Full-Stack Developer** focused on building modern, scalable web applications using the MERN stack. I enjoy turning ideas into real, user-friendly products — and I care just as much about how it's built as what gets shipped.
+## About me
 
-```python
-class AkshadGiri:
-    def __init__(self):
-        self.role = "Full-Stack Developer (MERN)"
-        self.current_focus = ["Backend System Design", "APIs & Authentication", "SaaS Architecture"]
-        self.learning = ["AWS", "Cloud Infrastructure", "Modern DevOps"]
-        self.collaboration = "Open to full-stack & AI-powered project ideas"
-        self.fuel = "Coffee ☕"
+I'm a full-stack developer who builds complete web applications, from the screens people use to the systems that run behind them. I care about products that are simple to use, quick to load and easy to keep improving.
 
-    def say_hi(self):
-        print("Let's build something great together!")
+Right now I'm deepening my backend and cloud skills, and I'm looking for a role where I can ship real features with a team that values good work.
 
-me = AkshadGiri()
-me.say_hi()
-```
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h4>🧩 What I do</h4>
+      Build web apps end to end: interface, server, database and deployment.
+    </td>
+    <td width="33%" valign="top">
+      <h4>📚 What I'm learning</h4>
+      Cloud hosting on AWS and designing systems that grow with their users.
+    </td>
+    <td width="33%" valign="top">
+      <h4>🤝 What I'm looking for</h4>
+      Full-stack or frontend roles, internships and freelance projects.
+    </td>
+  </tr>
+</table>
 
----
+<br />
 
-### 🎯 Current Focus
-
-- 🔭 **Working on:** Full-stack platforms and AI-powered applications
-- 🌱 **Learning:** Backend architecture, APIs, authentication, AWS & cloud deployment
-- 👯 **Open to:** Collaborating on full-stack & SaaS projects
-- 💬 **Ask me about:** React, Node.js, Express, MongoDB
-- 📫 **Reach me:** akshad19oct@gmail.com
-- ⚡ **Fun fact:** I enjoy transforming rough ideas into polished, working products
-
----
-
-### 🛠️ Tech Stack & Tools
-
-**Languages**
-
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-</p>
-
-**Frontend**
-
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white" />
-</p>
-
-**Backend & Databases**
-
-<p>
-  <img src="https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-</p>
-
-**Cloud & Deployment**
-
-<p>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
-  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
-</p>
-
-**Tools**
-
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
-</p>
-
----
-
-### 📌 Featured Projects
-
-| Project | Description | Tech |
-|---|---|---|
-| 🛒 [**Tech-shop**](https://github.com/AkshadGiri/Tech-shop) | Product-selling application with a full shopping cart flow. | `JavaScript` |
-| 🎨 [**imagify**](https://github.com/AkshadGiri/imagify) | Full-stack MERN app that turns text prompts into AI-generated images in seconds. | `MongoDB` `Express` `React` `Node.js` |
-
-> 📂 Browse all repositories [here](https://github.com/AkshadGiri?tab=repositories).
-
----
-
-
-### 🤝 Connect With Me
+## Featured work
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/akshad-giri/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:akshad19oct@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://github.com/AkshadGiri"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://instagram.com/akshad_giri3"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-</p>
-
----
-
-### 🎯 Let's Collaborate!
-
-I'm always excited to work on full-stack and AI-powered projects, contribute to open-source, or discuss backend architecture, APIs, and cloud deployment. Whether it's MERN, SaaS, or cloud-native apps — let's build something great together!
-
-> *"The best way to predict the future is to build it."*
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=AkshadGiri&color=00f7f7&style=flat-square&label=Profile+Views" />
+  <a href="https://github.com/AkshadGiri/imagify"><img src="./assets/imagify.svg" alt="Imagify: AI image generator" width="49%" /></a>
+  <a href="https://github.com/AkshadGiri/Tech-shop"><img src="./assets/Tech-shop.svg" alt="Tech Shop: online store" width="49%" /></a>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" />
+  <a href="https://github.com/AkshadGiri?tab=repositories">See all projects →</a>
 </p>
+
+<br />
+
+## Tools I work with
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,python,html,css,react,redux,nodejs,express,mongodb,mysql,aws,gcp,firebase,git,github&perline=8" alt="JavaScript, Python, HTML, CSS, React, Redux, Node.js, Express, MongoDB, MySQL, AWS, Google Cloud, Firebase, Git, GitHub" />
+</p>
+
+<table align="center">
+  <tr>
+    <td><b>Frontend</b></td>
+    <td>React, Redux, JavaScript, HTML, CSS</td>
+  </tr>
+  <tr>
+    <td><b>Backend</b></td>
+    <td>Node.js, Express, Python</td>
+  </tr>
+  <tr>
+    <td><b>Databases</b></td>
+    <td>MongoDB, MySQL</td>
+  </tr>
+  <tr>
+    <td><b>Cloud</b></td>
+    <td>AWS, Google Cloud, Firebase</td>
+  </tr>
+</table>
+
+<br />
+
+## Let's connect
+
+I'm happy to talk about job openings, a project you have in mind, or anything web development.
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/akshad-giri/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" height="28" /></a>
+  &nbsp;
+  <a href="mailto:akshad19oct@gmail.com"><img src="https://img.shields.io/badge/Email-334155?style=flat-square&logo=gmail&logoColor=white" alt="Email" height="28" /></a>
+  &nbsp;
+  <a href="RESUME_LINK_HERE"><img src="https://img.shields.io/badge/Resume-2563EB?style=flat-square&logo=readdotcv&logoColor=white" alt="Resume" height="28" /></a>
+  &nbsp;
+  <a href="PORTFOLIO_LINK_HERE"><img src="https://img.shields.io/badge/Portfolio-0EA5E9?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" height="28" /></a>
+</p>
+
 

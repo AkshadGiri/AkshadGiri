@@ -1,94 +1,77 @@
-<p align="center">
-  <img src="./assets/header.svg" alt="Akshad Giri, Full-Stack Developer" width="100%" />
-</p>
+<h1 align="center">Hi, I'm Akshad Giri 👋</h1>
+
+<h3 align="center">Full Stack Developer | MERN, Next.js, TypeScript</h3>
+
+<p align="center">Nagpur, India | Final-year B.Tech student, graduating 2027</p>
 
 <p align="center">
-  <a href="RESUME_LINK_HERE"><img src="./assets/resume.svg" alt="View Resume" height="56" /></a>
-  &nbsp;
-  <a href="PORTFOLIO_LINK_HERE"><img src="./assets/portfolio.svg" alt="Visit Portfolio" height="56" /></a>
-  &nbsp;
-  <a href="mailto:akshad19oct@gmail.com"><img src="./assets/email.svg" alt="Email me" height="56" /></a>
+  <a href="https://akshadgiri.github.io/myPortfolio/"><img src="https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://akshadgiri.github.io/myPortfolio/Akshad_Giri_Resume.pdf"><img src="https://img.shields.io/badge/Resume-2563EB?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume" /></a>
+  <a href="https://www.linkedin.com/in/akshad-giri/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:akshad19oct@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://leetcode.com/u/AkshadGiri/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="https://instagram.com/akshad_giri3"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
-
-<br />
 
 ## About me
 
-I'm a full-stack developer who builds complete web applications, from the screens people use to the systems that run behind them. I care about products that are simple to use, quick to load and easy to keep improving.
+I build complete web applications, from the screens people use to the systems that run behind them. My recent work covers payment integration, real-time updates and generative AI APIs.
 
-Right now I'm deepening my backend and cloud skills, and I'm looking for a role where I can ship real features with a team that values good work.
+- 🔭 **Latest project:** [BrewQR](https://github.com/AkshadGiri/BrewQR), QR ordering and payments for cafes
+- 📚 **Learning:** AWS, cloud deployment and system design
+- 🤝 **Looking for:** full stack, frontend or software engineering roles and internships
+- 🏆 **Top 10 finalist:** CodeRush Hackathon, YCCE
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h4>🧩 What I do</h4>
-      Build web apps end to end: interface, server, database and deployment.
-    </td>
-    <td width="33%" valign="top">
-      <h4>📚 What I'm learning</h4>
-      Cloud hosting on AWS and designing systems that grow with their users.
-    </td>
-    <td width="33%" valign="top">
-      <h4>🤝 What I'm looking for</h4>
-      Full-stack or frontend roles, internships and freelance projects.
-    </td>
-  </tr>
-</table>
+## Featured projects
 
-<br />
+### ☕ BrewQR: Cafe QR Ordering and Payments Platform
 
-## Featured work
+Customers scan a table QR code, order, pay and track their order live. Cashiers, the kitchen and the owner each get their own dashboard.
+
+- UPI (Razorpay), wallet, counter and credit payments
+- Signed webhooks, idempotency keys and atomic PostgreSQL transactions
+- Real-time order and kitchen updates with Socket.IO
+
+**Built with:** TypeScript, Next.js, React, PostgreSQL, Prisma, Socket.IO, Tailwind CSS, Docker
+
+**[Live demo](https://brewqr-production.up.railway.app)** | **[Code](https://github.com/AkshadGiri/BrewQR)**
+
+### 🎨 Imagify: AI Text-to-Image Platform
+
+Turns text prompts into images using 7 AI models across 4 providers, with a credit system and image history.
+
+- Razorpay and Stripe payments with server-side verification
+- Credits are refunded automatically when generation fails
+
+**Built with:** React, Node.js, Express, MongoDB, Tailwind CSS, Razorpay, Stripe
+
+**[Live demo](https://imagify-u9t1.vercel.app)** | **[Code](https://github.com/AkshadGiri/imagify)**
+
+### 🛒 Tech Shop: E-Commerce Web App
+
+An animated, responsive storefront with search, filters, sorting, a guided tour and a cart that survives page reloads.
+
+**Built with:** React, Redux Toolkit, React Router, Framer Motion, Vite
+
+**[Live demo](https://react-tech-shop-kappa.vercel.app)** | **[Code](https://github.com/AkshadGiri/Tech-shop)**
+
+[See all repositories →](https://github.com/AkshadGiri?tab=repositories)
+
+## Tech stack
 
 <p align="center">
-  <a href="https://github.com/AkshadGiri/imagify"><img src="./assets/imagify.svg" alt="Imagify: AI image generator" width="49%" /></a>
-  <a href="https://github.com/AkshadGiri/Tech-shop"><img src="./assets/Tech-shop.svg" alt="Tech Shop: online store" width="49%" /></a>
+  <img src="https://skillicons.dev/icons?i=js,ts,python,html,css,react,nextjs,redux,tailwind,vite,nodejs,express,mongodb,postgres,prisma,mysql,docker,githubactions,git,vercel&perline=10" alt="JavaScript, TypeScript, Python, HTML, CSS, React, Next.js, Redux, Tailwind CSS, Vite, Node.js, Express, MongoDB, PostgreSQL, Prisma, MySQL, Docker, GitHub Actions, Git, Vercel" />
 </p>
 
-<p align="center">
-  <a href="https://github.com/AkshadGiri?tab=repositories">See all projects →</a>
-</p>
-
-<br />
-
-## Tools I work with
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,python,html,css,react,redux,nodejs,express,mongodb,mysql,aws,gcp,firebase,git,github&perline=8" alt="JavaScript, Python, HTML, CSS, React, Redux, Node.js, Express, MongoDB, MySQL, AWS, Google Cloud, Firebase, Git, GitHub" />
-</p>
-
-<table align="center">
-  <tr>
-    <td><b>Frontend</b></td>
-    <td>React, Redux, JavaScript, HTML, CSS</td>
-  </tr>
-  <tr>
-    <td><b>Backend</b></td>
-    <td>Node.js, Express, Python</td>
-  </tr>
-  <tr>
-    <td><b>Databases</b></td>
-    <td>MongoDB, MySQL</td>
-  </tr>
-  <tr>
-    <td><b>Cloud</b></td>
-    <td>AWS, Google Cloud, Firebase</td>
-  </tr>
-</table>
-
-<br />
+| Area | Tools |
+| --- | --- |
+| **Languages** | JavaScript, TypeScript, Python, SQL, HTML, CSS |
+| **Frontend** | React, Next.js, Redux Toolkit, Tailwind CSS, Framer Motion, Vite |
+| **Backend** | Node.js, Express, REST APIs, Socket.IO, JWT, Razorpay, Stripe |
+| **Databases** | MongoDB, PostgreSQL, Prisma, MySQL |
+| **Tools and deployment** | Git, Docker, GitHub Actions, Vitest, Postman, Vercel, Railway |
 
 ## Let's connect
 
-I'm happy to talk about job openings, a project you have in mind, or anything web development.
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/akshad-giri/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" height="28" /></a>
-  &nbsp;
-  <a href="mailto:akshad19oct@gmail.com"><img src="https://img.shields.io/badge/Email-334155?style=flat-square&logo=gmail&logoColor=white" alt="Email" height="28" /></a>
-  &nbsp;
-  <a href="RESUME_LINK_HERE"><img src="https://img.shields.io/badge/Resume-2563EB?style=flat-square&logo=readdotcv&logoColor=white" alt="Resume" height="28" /></a>
-  &nbsp;
-  <a href="PORTFOLIO_LINK_HERE"><img src="https://img.shields.io/badge/Portfolio-0EA5E9?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" height="28" /></a>
-</p>
-
+Hiring, or have a project in mind? Email me at **[akshad19oct@gmail.com](mailto:akshad19oct@gmail.com)** or message me on **[LinkedIn](https://www.linkedin.com/in/akshad-giri/)**.
 

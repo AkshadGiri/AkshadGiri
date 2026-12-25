@@ -1,0 +1,37 @@
+name: Update profile
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/profile.yml"]
+  schedule:
+    - cron: "17 2 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack the zip and delete both zips
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          zip="Akshad_GitHub_Files (1).zip"
+          if [ -f "$zip" ]; then
+            unzip -q "$zip" -d "$RUNNER_TEMP/new"
+            cp -r "$RUNNER_TEMP/new/AkshadGiri/assets" "$RUNNER_TEMP/new/AkshadGiri/scripts" "$RUNNER_TEMP/new/AkshadGiri/Akshad_Giri_Resume.pdf" .
+            git rm -q "Akshad_GitHub_Files (1).zip" "Akshad_GitHub_Files.zip"
+            git add assets scripts Akshad_Giri_Resume.pdf
+            git -c user.name="Akshad Giri" -c user.email="158986257+AkshadGiri@users.noreply.github.com" commit -m "Add profile images and resume"
+            git push
+          fi
+      - name: Redraw the contributions graphic
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 scripts/activity.py
+          if ! git diff --quiet; then
+            git commit -am "Update contributions graphic"
+            git push
+          fi

@@ -44,6 +44,12 @@ I'm building LiiV now, starting with a NestJS API, a PostgreSQL schema for every
 
 **[Read the code](https://github.com/AkshadGiri/LiiV)** · TypeScript, NestJS, PostgreSQL, Prisma, Redis, Jest
 
+## Open source
+
+**[agentleak](https://github.com/Mayanknishad9/agentleak)** (Go), during Winter of Code Social 2026
+
+- [Made the CLI reject unknown arguments](https://github.com/Mayanknishad9/agentleak/pull/69) instead of silently ignoring them, with a test. Merged.
+
 ## What I work with
 
 <img src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,redux,tailwind,vite,nodejs,express,nestjs,postgres,prisma,mongodb,mysql,redis,docker,githubactions,vitest,jest,postman,vercel,git&perline=12" alt="TypeScript, JavaScript, Python, React, Next.js, Redux, Tailwind CSS, Vite, Node.js, Express, NestJS, PostgreSQL, Prisma, MongoDB, MySQL, Redis, Docker, GitHub Actions, Vitest, Jest, Postman, Vercel, Git" />

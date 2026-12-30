@@ -12,19 +12,19 @@ I'm a final-year B.Tech student, graduating in 2027, and I'm **looking for a ful
 
 **[Fly through this city in my 3D portfolio](https://akshadgiri.github.io/myPortfolio/)**, built with Three.js.
 
-## BrewQR runs a cafe from one QR code
+## FYND RAG answers from your documents and shows the proof
 
-Customers scan their table, order, pay and track the order live. The cashier, the kitchen and the owner each get their own screen, updated in real time.
+Ask a question about your own files. It finds the right passages, answers with citations, and checks each citation against its source.
 
-<a href="https://brewqr-production.up.railway.app"><img src="./assets/brewqr.webp" width="100%" alt="The four BrewQR screens in turn, showing sample data: owner dashboard, kitchen board, cashier approvals and customer menu" /></a>
+<a href="https://fynd-rag.vercel.app"><img src="https://raw.githubusercontent.com/AkshadGiri/FYND-AI/main/docs/images/demo.gif" width="100%" alt="A user asks what error PAY-4012 means and gets a cited answer. Clicking the citation opens the source passage, and the retrieval inspector shows how each passage was ranked. The documents are fictional samples." /></a>
 
-**[Open BrewQR](https://brewqr-production.up.railway.app)** · **[Read the code](https://github.com/AkshadGiri/BrewQR)** · TypeScript, Next.js, PostgreSQL, Prisma, Socket.IO, Razorpay, Docker
+- **It searches two ways.** Vector search finds the meaning, BM25 finds exact words and codes, and a second model re-ranks the best results.
+- **It can say no.** When your documents don't hold enough evidence, it is built to refuse instead of guessing.
+- **The search is measured.** Hybrid search with re-ranking reached 0.968 Recall@5, against 0.907 for vector search alone, on a small set of 20 questions.
 
-<img src="./assets/payment.svg" width="100%" alt="Try to break the payment. Tap Pay 20 times: 19 stopped, 1 charged. Spend one balance twice: 1 paid, 1 refused. Close the browser: the order still goes through. Edit the price: the bill is still ₹294." />
+**[Open FYND RAG](https://fynd-rag.vercel.app)** · **[Read the code](https://github.com/AkshadGiri/FYND-AI)** · Python, FastAPI, React, TypeScript, PostgreSQL, Qdrant, Docker
 
-| 31 | 4 | 57 |
-| :--- | :--- | :--- |
-| payment and ledger tests, run against a real PostgreSQL database | ways to pay: UPI, wallet, counter and approved credit | API routes across customer, cashier, kitchen and owner |
+<sub>The free server sleeps when unused, so the first request can take about a minute.</sub>
 
 <br />
 
@@ -38,28 +38,35 @@ Customers scan their table, order, pay and track the order live. The cashier, th
 
 <br />
 
-<a href="https://github.com/AkshadGiri/LiiV"><img src="./assets/liiv.webp" width="100%" alt="LiiV is one API for your own life. Coding, fitness, sleep, reading and productivity records, brought together in one store you own." /></a>
+<a href="https://liiv.onrender.com"><img src="./assets/liiv.webp" width="100%" alt="LiiV is one API for your own life. Coding, fitness, sleep, reading and productivity records, brought together in one store you own." /></a>
 
-I'm building LiiV now, starting with a NestJS API, a PostgreSQL schema for every kind of activity, generated API docs and tests.
+- **Everything in one place.** It syncs GitHub and Google Calendar, imports CSV files and takes manual entries.
+- **An API to build on.** 15 read-only endpoints, with API keys you can limit by category, and signed webhooks.
+- **Your data stays yours.** Export all of it, or delete your account, at any time.
 
-**[Read the code](https://github.com/AkshadGiri/LiiV)** · TypeScript, NestJS, PostgreSQL, Prisma, Redis, Jest
+**[Open LiiV](https://liiv.onrender.com)** · **[Read the code](https://github.com/AkshadGiri/LiiV)** · TypeScript, Next.js, NestJS, PostgreSQL, Prisma, Redis, Docker
+
+<sub>The demo needs no account and uses simulated data. The first visit can take about a minute.</sub>
 
 ## Open source
 
-**[agentleak](https://github.com/Mayanknishad9/agentleak)** (Go), during Winter of Code Social 2026
+**5 merged pull requests in 3 projects**, during Winter of Code Social 2026
 
-- [Made the CLI reject unknown arguments](https://github.com/Mayanknishad9/agentleak/pull/69) instead of silently ignoring them, with a test. Merged.
+| Project | What I contributed |
+| :--- | :--- |
+| **[agentleak](https://github.com/Mayanknishad9/agentleak)**<br />Go | Made the CLI [reject unknown arguments](https://github.com/Mayanknishad9/agentleak/pull/69), and added rules that detect leaked [Postman API keys](https://github.com/Mayanknishad9/agentleak/pull/76) and [HashiCorp Vault tokens](https://github.com/Mayanknishad9/agentleak/pull/82) |
+| **[gitcompare](https://github.com/Kuldeeep18/gitcompare)**<br />Next.js, TypeScript | Fixed [low-contrast text in light mode](https://github.com/Kuldeeep18/gitcompare/pull/152) and a broken hover style |
+| **[Mumbai Commute Disruption](https://github.com/CoderSoham345/Mumbai_commute-disruption)**<br />React, TypeScript | Made the page title and description [show the active route](https://github.com/CoderSoham345/Mumbai_commute-disruption/pull/177), with tests |
 
 ## What I work with
 
-<img src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,redux,tailwind,vite,nodejs,express,nestjs,postgres,prisma,mongodb,mysql,redis,docker,githubactions,vitest,jest,postman,vercel,git&perline=12" alt="TypeScript, JavaScript, Python, React, Next.js, Redux, Tailwind CSS, Vite, Node.js, Express, NestJS, PostgreSQL, Prisma, MongoDB, MySQL, Redis, Docker, GitHub Actions, Vitest, Jest, Postman, Vercel, Git" />
+<img src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,redux,tailwind,vite,nodejs,express,nestjs,fastapi,postgres,prisma,mongodb,mysql,redis,docker,githubactions,vitest,jest,postman,vercel,git&perline=12" alt="TypeScript, JavaScript, Python, React, Next.js, Redux, Tailwind CSS, Vite, Node.js, Express, NestJS, FastAPI, PostgreSQL, Prisma, MongoDB, MySQL, Redis, Docker, GitHub Actions, Vitest, Jest, Postman, Vercel, Git" />
 
 | | |
 | :--- | :--- |
 | **Education** | B.Tech, Jhulelal Institute of Technology, Nagpur. CGPA 9.44 out of 10 |
 | **Hackathon** | Top 10 finalist, CodeRush, YCCE |
 | **Practice** | 41 problems in [SolvingLeetcodeEveryday](https://github.com/AkshadGiri/SolvingLeetcodeEveryday) |
-| **Also working on** | Fynd RAG, a hybrid assistant |
 | **Learning** | AWS, cloud deployment and system design |
 
 <img src="./assets/activity.svg" width="100%" alt="My GitHub contributions over the last 26 weeks, drawn as a ridge" />
